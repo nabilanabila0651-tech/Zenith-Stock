@@ -211,6 +211,5 @@ Akses sistem di browser Anda melalui alamat **[http://127.0.0.1:5000/](http://12
 
 ## 👥 Pengembang Utama (Developer)
 
-Sistem informasi logistik ZenithStock Enterprise dirancang dan dikembangkan sepenuhnya oleh:
+Sistem informasi logistik ZenithStock Enterprise dirancang dan dikembangkan sepenuhnya untuk Tasya Nabila.
 
-* **Developer:** Gempur Budi Anarki
